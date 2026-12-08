@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakshayaa - Frontend Developer</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+  body{background:#F0F6FF;color:#222}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:white;position:sticky;top:0}
+  header b{font-size:22px;color:#4A6CF7}
+  nav a{margin-left:20px;text-decoration:none;color:#222;font-weight:600}
+  .hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:60px 8%;gap:30px}
+  .hero h1{font-size:48px;line-height:1.1}
+  .hero h1 span{color:#4A6CF7}
+  .hero p{margin:15px 0;color:#555;font-size:18px}
+  .btn{background:#4A6CF7;color:white;padding:12px 25px;border-radius:30px;text-decoration:none;display:inline-block;font-weight:bold}
+  .btn2{border:2px solid #222;padding:10px 22px;border-radius:30px;text-decoration:none;color:#222;margin-left:10px;font-weight:bold}
+  .card-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:20px 8%}
+  .card{background:white;padding:25px;border-radius:20px;box-shadow:0 5px 20px rgba(0,0,0,0.08)}
+  .card h3{margin-bottom:10px}
+  .section{padding:40px 8%}
+  .section h2{font-size:30px;margin-bottom:20px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skills span{background:#DCE6FF;padding:8px 18px;border-radius:20px;font-weight:600}
+  footer{background:#222;color:white;text-align:center;padding:25px}
+  footer a{color:#A9C1FF;text-decoration:none;margin:0 10px}
+  @media(max-width:600px){.hero h1{font-size:34px} nav a{margin-left:10px;font-size:14px}}
+</style>
+</head>
+<body>
+
+<header>
+  <b>Rakshayaa.</b>
+  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section class="hero">
+  <div>
+    <p>👋 Hi, I'm</p>
+    <h1>Rakshayaa<br><span>Frontend Developer</span></h1>
+    <p>I build clean, responsive & beautiful websites using HTML & CSS.<br>I love turning designs into real websites.</p>
+    <a class="btn" href="#contact">Contact Me</a>
+    <a class="btn2" href="#skills">My Skills</a>
+  </div>
+  <div style="font-size:120px">💻</div>
+</section>
+
+<section class="section" id="about">
+  <h2>About Me</h2>
+  <p>I am Rakshayaa, a Frontend Developer from Tamil Nadu. I specialize in HTML5 & CSS3. I create responsive landing pages using Flexbox & Grid that look great on mobile and desktop.</p>
+</section>
+
+<section class="card-box">
+  <div class="card"><h3>💻 HTML5</h3><p>Clean semantic structure for all websites.</p></div>
+  <div class="card"><h3>🎨 CSS3</h3><p>Flexbox, Grid, Responsive Design & Animations.</p></div>
+  <div class="card"><h3>📱 Responsive</h3><p>Mobile-friendly websites that work everywhere.</p></div>
+</section>
+
+<section class="section" id="skills">
+  <h2>My Skills</h2>
+  <div class="skills">
+    <span>HTML5</span><span>CSS3</span><span>Flexbox</span><span>CSS Grid</span><span>Responsive Design</span><span>UI Design</span>
+  </div>
+</section>
+
+<footer id="contact">
+  <h3>Let's Connect!</h3><br>
+  <a href="#">Instagram</a> | <a href="#">LinkedIn</a> | <a href="#">GitHub</a>
+  <p style="margin-top:15px;font-size:13px;color:#aaa">© 2026 Rakshayaa. Made with ❤️</p>
+</footer>
+
+</body>
+</html>
